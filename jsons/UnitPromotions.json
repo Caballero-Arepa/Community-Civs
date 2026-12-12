@@ -6,16 +6,29 @@
 	},
 	{
 		"name": "Deflect",
-		"uniques": ["Block the next Ranged attack and gain Ranged Immunity for 1 turn. Doesn't apply vs Air units. Cooldown: 5 turns.",
-					"[+1000]% Strength <when defending> <vs [Ranged]> <for units without [Deflect Cooldown]> <hidden from users>"]
-	},
-	{
-		"name": "Deflect Active",
-		"uniques": ["[+1000]% Strength <when defending> <vs [{non-[Air]} {Ranged}]>"]
+		"uniques": ["Comment [Block the next Ranged attack. Cooldown: 5 turns.]",
+					"[+1000]% Strength <when defending> <vs [Ranged] units> <for units without [Deflect Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Deflect Cooldown] status for [5] turn(s) <upon entering combat> <when defending> <vs [Ranged] units> <for units without [Deflect Cooldown]> <hidden from users>",
+					]
 	},
 	{
 		"name": "Deflect Cooldown",
-		"uniques": ["Deflect is on cooldown", "Deflect CD <hidden from users>"]
+		"uniques": ["Comment [[Deflect] is on cooldown]"]
+	},
+	{
+		"name": "Kebal",
+		"uniques": ["Comment [Heals 25 HP upon being reduced to 25 HP or less. Can only be activated once.]",
+					"[This Unit] gains the [Kebal Active] promotion <hidden from users>",
+					"[This Unit] loses the [Kebal Active] promotion <upon losing at least [1] HP in a single attack> <when below [26] HP> <for units with [Kebal Active]> <hidden from users>",
+					]		
+	},
+	{
+		"name": "Kebal Active",
+		"uniques": [
+					"Comment [Kebal is available]",
+					"[+1]% Strength <hidden from users>", 
+					"[This Unit] heals [25] HP <upon losing at least [1] HP in a single attack> <when below [26] HP> <hidden from users>",
+					],
 	},
 //Small people
 	{
