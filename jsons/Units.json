@@ -26,8 +26,8 @@
 		"upgradesTo": "Rifleman",
 		"obsoleteTech": "Rifling",
 		"attackSound": "shot",
-		"uniques": ["Starts with 15 experience"],
-		"promotions": ["Deflect"],
+		"uniques": ["Starts with 15 XP"],
+		"promotions": ["Deflect", "Kebal"],
         	"civilopediaText": [
 			{"text": "Abdi Dalem poro Sultanipun Hankunesia"}
 		]
